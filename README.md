@@ -1,6 +1,6 @@
 Project Title: Essential Micro-behaviors of Hybrid Team Managers
 
-The Live Link: (This is where you will paste your clickable GitHub Pages URL so they can play the course!)
+The Live Link: https://karenvillareal.github.io/Essential-micro-behaviours-of-Hybrid-Team-Managers/
 
 Target Audience: New or experienced managers transitioning into a hybrid office model.
 
